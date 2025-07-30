@@ -1,4 +1,4 @@
-# SKG-IF to TeslaRIS Crosswalk
+# SKG-IF to TeslaRIS SSSOM Crosswalk
 
 This page documents the mapping (crosswalk) between entities and properties in the **SKG-IF** model and the **TeslaRIS** model, based on the [SSSOM](https://w3id.org/sssom/) mapping specification.
 
