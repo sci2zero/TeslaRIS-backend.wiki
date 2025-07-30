@@ -12,8 +12,7 @@ Each section corresponds to a domain class (e.g., Agent, Venue) and lists all pr
 
 * **Match**: `skos:exactMatch`
 * **Justification**: `semapv:ManualMappingCuration`
-* **Condition**: `entity_type="person"`
-* **Comment**: Mapping is valid only if the entity is of type "person"
+* **Condition**: In JSON there should be `entity_type="person"`
 
 ### `skgif:local_identifier → teslaris:localIdentifier`
 
@@ -21,12 +20,12 @@ Each section corresponds to a domain class (e.g., Agent, Venue) and lists all pr
 * **Justification**: `semapv:LexicalMatching`
 * **Comment**: Only applicable if format is JSON; in RDF it's part of the URI
 
-### `datacite:hasIdentifier → teslaris:orcid`
+### `datacite:hasIdentifier[scheme=orcid] → teslaris:orcid`
 
 * **Match**: `skos:narrowMatch`
 * **Justification**: `semapv:ManualMappingCuration`
 * **Condition**: `identifier.scheme="orcid"`
-* **Comment**: `identifier.value` maps only when scheme is `orcid`
+* **Comment**: `identifier.value (literal:hasLiteralValue)` maps only when scheme is `orcid (datacite:usesIdentifierScheme datacite:orcid)`
 
 ### `foaf:givenName → teslaris:firstname`
 
@@ -72,7 +71,7 @@ Each section corresponds to a domain class (e.g., Agent, Venue) and lists all pr
 
 * **Match**: `skos:broadMatch`
 * **Justification**: `semapv:ManualMappingCuration`
-* **Condition**: `entity_type="organisation"`
+* **Condition**: In JSON there should be `entity_type="organisation"`
 
 ### `foaf:name → teslaris:name`
 
@@ -110,7 +109,7 @@ Each section corresponds to a domain class (e.g., Agent, Venue) and lists all pr
 
 * **Match**: `skos:exactMatch`
 * **Justification**: `semapv:ManualMappingCuration`
-* **Condition**: `entity_type="venue" and type="journal"`
+* **Condition**: In JSON there should be `entity_type="venue" and type="journal"`
 
 ### `fabio:ConferenceSeries → teslaris:Conference`
 
@@ -140,7 +139,7 @@ Each section corresponds to a domain class (e.g., Agent, Venue) and lists all pr
 
 * **Match**: `skos:exactMatch`
 * **Justification**: `semapv:ManualMappingCuration`
-* **Condition**: `entity_type="product" AND product_type="literature" AND manifestations.type.class="http://purl.org/spar/fabio/JournalArticle"`
+* **Condition**: In JSON there should be `entity_type="product" AND product_type="literature" AND manifestations.type.class="http://purl.org/spar/fabio/JournalArticle"`
 
 ### `dcterms:title → teslaris:title`
 
@@ -186,7 +185,7 @@ Each section corresponds to a domain class (e.g., Agent, Venue) and lists all pr
 
 * **Match**: `skos:broadMatch`
 * **Justification**: `semapv:ManualMappingCuration`
-* **Comment**: TeslaRIS: author, editor, reviewer, advisor, board\_member
+* **Comment**: TeslaRIS: author, editor, reviewer, advisor, board\_member, while SKG-IF: author, editor, publisher
 
 ### `co:index → teslaris:order`
 
