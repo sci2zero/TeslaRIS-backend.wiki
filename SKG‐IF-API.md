@@ -139,7 +139,7 @@ To begin harvesting from external SKG-IF endpoints:
 
 <img width="1213" height="606" alt="image" src="https://github.com/user-attachments/assets/491d169d-01da-4407-9ae3-852b1eea21a2" />
 
-Once set-up, the scheduled task will appear in scheduled tasks list. The result of this harvest will be
+Once set-up, the scheduled task will appear in `Scheduled Harvests` tab. The result of this harvest will be
 temporarily stored in a MongoDB intermediate database. Every author from the publication that has an user profile
 on our platform will receive a notification stating that he/she can perform the loading process. 
 
