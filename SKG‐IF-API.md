@@ -134,7 +134,23 @@ To begin harvesting from external SKG-IF endpoints:
 - Navigate to the administration interface
 - Go to the harvester section -> 'SKG-IF sources' tab
 - Select one of the configured SKG-IF API sources
-- Insert the optional author or institution identifiers used for targeted harvesting
+- Insert the optional author or institution identifiers used for targeted harvesting (any supported identifier will do, e.g. ORCID, Scopus, OpenAlex, ROR...)
 - Set up automatic harvesting schedules that TeslaRIS enables
 
-Once set-up, the scheduled task will appear in scheduled tasks list.
+<img width="1213" height="606" alt="image" src="https://github.com/user-attachments/assets/491d169d-01da-4407-9ae3-852b1eea21a2" />
+
+Once set-up, the scheduled task will appear in scheduled tasks list. The result of this harvest will be
+temporarily stored in a MongoDB intermediate database. Every author from the publication that has an user profile
+on our platform will receive a notification stating that he/she can perform the loading process. 
+
+Once started (by clicking on `Load documents`), the loading process guides the researcher through a wizard that performs semi-automated loading of data. First, the user has to bind every
+author from the imported publication to an author in our system. The system tries to perform this step automatically
+using import platform’s unique identified (e.g. Scopus Author ID, ORCID ID etc.). If it fails to do so, our database is
+queried by author name and user is given a list of potential candidates to manually choose from. Should the user not
+find an adequate match or should our database query return no results, the new researcher is automatically created and
+process is continued to the next author until we reach an end of the list. The important detail here is that once this step
+is completed with a certain author, the platform’s unique ID will be automatically bound to said researcher, ensuring
+that next time this process is completed automatically by the system, without additional user’s interaction. After that,
+the same process is repeated for authors’ affiliations and journal/proceedings that the publication is published in. In
+the end, the user is presented with other publication metadata, such as description, keywords etc., so he/she can edit
+all other details about the publication. Submitting this last form means that publication will be successfully loaded into our system and the user can continue to the next one. 
