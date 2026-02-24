@@ -154,3 +154,10 @@ that next time this process is completed automatically by the system, without ad
 the same process is repeated for authors’ affiliations and journal/proceedings that the publication is published in. In
 the end, the user is presented with other publication metadata, such as description, keywords etc., so he/she can edit
 all other details about the publication. Submitting this last form means that publication will be successfully loaded into our system and the user can continue to the next one. 
+
+## Acknowledgement
+This project has received funding from the European Union's Horizon Europe research and innovation programme under grant agreement No 101094406.
+
+<img src="https://github.com/user-attachments/assets/0a1472ed-f7bb-495a-b344-8626c876dbbf" width="15%" />
+
+<img src="https://github.com/user-attachments/assets/9ae55238-2569-49cb-aa00-ab95f8027bca" width="15%" />
