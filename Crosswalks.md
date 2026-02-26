@@ -270,6 +270,7 @@ Each section corresponds to a domain class (e.g., Agent, Venue) and lists all pr
 |scoro:withContribution                   |contribution                    |skos:relatedMatch|teslaris:contributionDescription   |contributionDescription   |semapv:ManualMappingCuration|orcid:0000-0002-9942-5532|1         |TeslaRIS has only free text desciption of the contribution, no structure, no enumerations, no support for CRediT                                                                                                                                                                                                                                                                                                     |
 |pro:relatesToOrganization                |declared_affiliation            |skos:relatedMatch|teslaris:affiliationStatement      |affiliationStatement      |semapv:ManualMappingCuration|orcid:0000-0002-9942-5533|1         |If preservation of the related organization as a managed bean is needed, then the field teslaris:institution from PersonContribution might be used.                                                                                                                                                                                                                                                                  |
 
+
 ## Acknowledgement
 This project has received funding from the European Union's Horizon Europe research and innovation programme under grant agreement No 101094406.
 
